@@ -19,6 +19,10 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 const corsOptions = {
     origin:`http//localhost:5173`,
+    origin: `http://localhost:5173`
+
+// TO:
+origin: [`http://localhost:5173`, `https://major-project-sigma-azure.vercel.app`]
     credentials:true
 }
 app.use(cors(corsOptions));
