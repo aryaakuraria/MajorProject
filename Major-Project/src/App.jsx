@@ -7,6 +7,8 @@ import JobDetail from './pages/JobDetail'
 import Profile from './pages/Profile'
 import PostJob from './pages/PostJob'
 import Applicants from './pages/Applicants'
+import RegisterCompany from './pages/RegisterCompany'
+import RecruiterDashboard from './pages/RecruiterDashboard'
 
 const router = createBrowserRouter([
   { path: '/', element: <Home /> },
@@ -17,6 +19,10 @@ const router = createBrowserRouter([
   { path: '/profile', element: <Profile /> },
   { path: '/admin/postjob', element: <PostJob /> },
   { path: '/admin/applicants', element: <Applicants /> },
+  { path: '/admin/company/register', element: <RegisterCompany /> },
+  { path: '/admin/dashboard', element: <RecruiterDashboard /> },
+  { path: '/admin/applicants/:id', element: <Applicants /> },
+
 ])
 
 function App() {
